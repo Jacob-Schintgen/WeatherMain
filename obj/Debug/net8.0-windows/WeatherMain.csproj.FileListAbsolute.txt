@@ -1,0 +1,14 @@
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\bin\Debug\net8.0-windows\WeatherMain.exe
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\bin\Debug\net8.0-windows\WeatherMain.deps.json
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\bin\Debug\net8.0-windows\WeatherMain.runtimeconfig.json
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\bin\Debug\net8.0-windows\WeatherMain.dll
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\bin\Debug\net8.0-windows\WeatherMain.pdb
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\obj\Debug\net8.0-windows\WeatherMain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\obj\Debug\net8.0-windows\WeatherMain.AssemblyInfoInputs.cache
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\obj\Debug\net8.0-windows\WeatherMain.AssemblyInfo.cs
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\obj\Debug\net8.0-windows\WeatherMain.csproj.CoreCompileInputs.cache
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\obj\Debug\net8.0-windows\WeatherMain.dll
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\obj\Debug\net8.0-windows\refint\WeatherMain.dll
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\obj\Debug\net8.0-windows\WeatherMain.pdb
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\obj\Debug\net8.0-windows\WeatherMain.genruntimeconfig.cache
+C:\Users\jacob\source\repos\WeatherMain\WeatherMain\obj\Debug\net8.0-windows\ref\WeatherMain.dll
